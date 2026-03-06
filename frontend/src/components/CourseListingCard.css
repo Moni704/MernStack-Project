@@ -1,0 +1,152 @@
+/* ===============================
+   COURSE CARD (MAIN BOX)
+================================ */
+.course-card {
+  background: #ffffff;
+  border: 2px solid #000;
+  border-radius: 10px;
+  padding: 26px 30px;
+  max-width: 80%;
+  display: grid;
+  grid-template-columns: 90px 1fr 1fr auto;
+  column-gap: 40px;
+  align-items: start;
+}
+
+/* ===============================
+   LOGO (LEFT)
+================================ */
+.course-left {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.course-left img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+/* ===============================
+   LEFT DETAILS
+================================ */
+.course-left-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.course-left-details a {
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.course-left-details a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   RIGHT DETAILS
+================================ */
+.course-right-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.view-other-domains-container {
+  margin-top: 12px;
+}
+
+.view-other-domains {
+  font-size: 13px;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.view-other-domains:hover {
+  text-decoration: underline;
+}
+
+.other-domains-list {
+  margin-top: 8px;
+  padding-left: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.other-domain-item {
+  font-size: 12px;
+  color: #1e293b;
+  padding: 2px 0;
+}
+
+/* ===============================
+   ACTION BUTTONS (RIGHT SIDE)
+================================ */
+.course-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.course-actions button {
+  width: 110px;
+  height: 40px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Apply */
+.btn-apply {
+  background: #ffffff;
+  border: 2px solid #22c55e;
+  color: #22c55e;
+}
+
+.btn-apply:hover {
+  background: #22c55e;
+  color: #ffffff;
+}
+
+/* Contact */
+.btn-contact {
+  background: #ffffff;
+  border: 2px solid #2563eb;
+  color: #2563eb;
+}
+
+.btn-contact:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* ===============================
+   RESPONSIVE (MOBILE)
+================================ */
+@media (max-width: 900px) {
+  .course-card {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .course-actions {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .course-actions button {
+    width: 140px;
+  }
+}

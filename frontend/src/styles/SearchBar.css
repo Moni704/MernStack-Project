@@ -1,0 +1,58 @@
+.search-container {
+  display: flex;
+  gap: 15px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  align-items: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.search-input {
+  padding: 12px;
+  width: 220px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.search-btn {
+  padding: 12px 25px;
+  background-color: #5b3cc4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background-color: #472bb8;
+}
+
+
+@media (max-width: 768px) {
+  .search-container {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .course-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .course-card img {
+    margin: 0 auto 10px;
+  }
+
+  .course-actions {
+    justify-content: center;
+    gap: 10px;
+  }
+}

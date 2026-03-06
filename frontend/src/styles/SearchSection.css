@@ -1,0 +1,83 @@
+/* .search-section {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 220px;
+  margin-left: 300px;
+}
+
+.search-section select,
+.search-section button {
+  padding: 30px 30px 30px 30px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.search-section button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.search-section button:hover {
+  background-color: #4338ca;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 5px;
+  width: 100%;
+} */
+
+
+
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding-top: 2px;
+  min-height: 100vh;
+}
+
+/* SAME SIZE FOR DROPDOWNS */
+.search-box {
+  width: 260px;
+  height: 56px;
+
+  padding: 0 16px;
+  font-size: 16px;
+
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+
+  background: #fff;
+  cursor: pointer;
+}
+
+/* SAME SIZE FOR BUTTON */
+.search-btn {
+  width: 260px;
+  height: 56px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  background-color: #4f46e5;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.search-btn:hover {
+  background-color: #4338ca;
+}

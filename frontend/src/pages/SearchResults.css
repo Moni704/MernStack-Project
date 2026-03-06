@@ -1,0 +1,194 @@
+/* ===============================
+   PAGE
+================================ */
+.search-results-container {
+  max-width: 1100px;
+  /* margin: 40px 40px 40px 40px; */
+  margin-left: 140px;
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+
+.results-count {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* ===============================
+   COURSE LIST
+================================ */
+.courses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ===============================
+   COURSE CARD (MAIN BOX)
+================================ */
+.course-card {
+  border: 2px solid #000;
+  border-radius: 12px;
+  padding: 24px 30px;
+
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr 140px;
+  column-gap: 30px;
+  align-items: center;
+  background: #fff;
+}
+
+/* ===============================
+   LOGO
+================================ */
+.course-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.course-left img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* ===============================
+   LEFT DETAILS
+   (Course / Institute / Duration)
+================================ */
+.course-left-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  font-size: 15px;
+}
+
+.course-left-details strong {
+  font-weight: 900;
+}
+
+.course-left-details a {
+  color: #2563eb;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.course-left-details a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   RIGHT DETAILS
+   (Price / Rating / Other domain)
+================================ */
+.course-right-details {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 15px;
+}
+
+.course-right-details strong {
+  font-weight: 900;
+}
+
+.view-other-domains {
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.view-other-domains:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+.course-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: stretch;
+}
+
+.btn-apply {
+  border: 2px solid #22c55e;
+  background: #fff;
+  color: #22c55e;
+  padding: 8px 0;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-apply:hover {
+  background: #22c55e;
+  color: #fff;
+}
+
+.btn-contact {
+  border: 2px solid #2563eb;
+  background: #fff;
+  color: #2563eb;
+  padding: 8px 0;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-contact:hover {
+  background: #2563eb;
+  color: #fff;
+}
+
+
+/* ===============================
+   COURSE & INSTITUTE TEXT
+================================ */
+
+/* Course name */
+.course-left-details .course-name {
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Institute name */
+.course-left-details .institute-name {
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.course-left-details .course-name:hover,
+.course-left-details .institute-name:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* ===============================
+   RESPONSIVE (MOBILE)
+================================ */
+@media (max-width: 900px) {
+  .course-card {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .course-actions {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

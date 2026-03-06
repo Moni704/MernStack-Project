@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERN Stack - Course Syllabus</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 3px solid #6366f1;
+        }
+        
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #6366f1;
+            margin-bottom: 10px;
+        }
+        
+        h1 {
+            color: #1f2937;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #6b7280;
+            font-size: 18px;
+        }
+        
+        .course-info {
+            background: #f9fafb;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            border-left: 4px solid #6366f1;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: center;
+        }
+        
+        .info-label {
+            font-weight: 600;
+            color: #4b5563;
+            margin-right: 10px;
+        }
+        
+        .info-value {
+            color: #1f2937;
+        }
+        
+        h2 {
+            color: #1f2937;
+            font-size: 24px;
+            margin: 30px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        
+        .module {
+            margin-bottom: 30px;
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        
+        .module-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #6366f1;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .module-number {
+            background: #6366f1;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 16px;
+        }
+        
+        .topics {
+            list-style: none;
+            padding-left: 50px;
+        }
+        
+        .topics li {
+            padding: 8px 0;
+            position: relative;
+        }
+        
+        .topics li:before {
+            content: "✓";
+            position: absolute;
+            left: -25px;
+            color: #10b981;
+            font-weight: bold;
+        }
+        
+        .footer {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e5e7eb;
+            text-align: center;
+            color: #6b7280;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🎓 BILLMON</div>
+            <h1>MERN Stack Development</h1>
+            <p class="subtitle">Complete Full-Stack JavaScript Course</p>
+        </div>
+        
+        <div class="course-info">
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="info-label">Duration:</span>
+                    <span class="info-value">5-6 Months</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Level:</span>
+                    <span class="info-value">Beginner to Advanced</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Mode:</span>
+                    <span class="info-value">Online / Offline / Hybrid</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Certificate:</span>
+                    <span class="info-value">Yes</span>
+                </div>
+            </div>
+        </div>
+        
+        <h2>📚 Course Overview</h2>
+        <p style="margin-bottom: 20px; color: #4b5563;">
+            Master the MERN stack (MongoDB, Express.js, React.js, Node.js) and become a modern full-stack JavaScript developer. 
+            This comprehensive course covers everything from fundamentals to advanced concepts, with hands-on projects and real-world applications.
+        </p>
+        
+        <h2>📖 Detailed Syllabus</h2>
+        
+        <div class="module">
+            <div class="module-title">
+                <span class="module-number">1</span>
+                JavaScript ES6+ Fundamentals
+            </div>
+            <ul class="topics">
+                <li>Variables, Data Types & Operators</li>
+                <li>Arrow Functions & Template Literals</li>
+                <li>Destructuring & Spread Operators</li>
+                <li>Promises & Async/Await</li>
+                <li>Modules (Import/Export)</li>
+                <li>Array & Object Methods</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <div class="module-title">
+                <span class="module-number">2</span>
+                Node.js & Express.js Backend
+            </div>
+            <ul class="topics">
+                <li>Node.js Fundamentals & NPM</li>
+                <li>Express.js Framework Setup</li>
+                <li>RESTful API Development</li>
+                <li>Middleware & Error Handling</li>
+                <li>Authentication & Authorization (JWT)</li>
+                <li>File Upload & Validation</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <div class="module-title">
+                <span class="module-number">3</span>
+                MongoDB & Mongoose
+            </div>
+            <ul class="topics">
+                <li>MongoDB Database Basics</li>
+                <li>CRUD Operations</li>
+                <li>Mongoose ODM & Schema Design</li>
+                <li>Data Modeling & Relationships</li>
+                <li>Aggregation & Indexing</li>
+                <li>Database Security Best Practices</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <div class="module-title">
+                <span class="module-number">4</span>
+                React.js & Hooks
+            </div>
+            <ul class="topics">
+                <li>React Fundamentals & JSX</li>
+                <li>Components & Props</li>
+                <li>State Management with Hooks (useState, useEffect)</li>
+                <li>React Router for Navigation</li>
+                <li>Forms & Controlled Components</li>
+                <li>Custom Hooks & Context API</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <div class="module-title">
+                <span class="module-number">5</span>
+                Redux State Management
+            </div>
+            <ul class="topics">
+                <li>Redux Core Concepts</li>
+                <li>Actions, Reducers & Store</li>
+                <li>Redux Toolkit (Modern Approach)</li>
+                <li>Async Actions with Redux Thunk</li>
+                <li>Redux DevTools</li>
+                <li>Best Practices & Patterns</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <div class="module-title">
+                <span class="module-number">6</span>
+                Full-Stack Integration & Deployment
+            </div>
+            <ul class="topics">
+                <li>Connecting Frontend & Backend</li>
+                <li>API Integration with Axios</li>
+                <li>Environment Variables & Configuration</li>
+                <li>Git & Version Control</li>
+                <li>Deployment (Heroku, Vercel, Netlify)</li>
+                <li>Performance Optimization</li>
+            </ul>
+        </div>
+        
+        <h2>🎯 Learning Outcomes</h2>
+        <ul class="topics" style="padding-left: 25px; margin-bottom: 30px;">
+            <li>Build complete full-stack web applications from scratch</li>
+            <li>Create RESTful APIs with Node.js and Express</li>
+            <li>Design and implement MongoDB databases</li>
+            <li>Develop modern, responsive UIs with React</li>
+            <li>Implement state management with Redux</li>
+            <li>Deploy applications to production</li>
+        </ul>
+        
+        <h2>💼 Career Opportunities</h2>
+        <ul class="topics" style="padding-left: 25px;">
+            <li>Full-Stack JavaScript Developer</li>
+            <li>MERN Stack Developer</li>
+            <li>Frontend React Developer</li>
+            <li>Backend Node.js Developer</li>
+            <li>Web Application Developer</li>
+        </ul>
+        
+        <div class="footer">
+            <p><strong>BILLMON - Excellence in IT Education</strong></p>
+            <p>For more information, visit www.billmon.com or contact us at info@billmon.com</p>
+        </div>
+    </div>
+</body>
+</html>

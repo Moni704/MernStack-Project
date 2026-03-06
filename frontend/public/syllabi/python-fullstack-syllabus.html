@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Full Stack - Course Syllabus</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 3px solid #10b981;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #10b981;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #1f2937;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #6b7280;
+            font-size: 18px;
+        }
+
+        .course-info {
+            background: #f9fafb;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            border-left: 4px solid #10b981;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #4b5563;
+            margin-right: 10px;
+        }
+
+        .info-value {
+            color: #1f2937;
+        }
+
+        h2 {
+            color: #1f2937;
+            font-size: 24px;
+            margin: 30px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+
+        .module {
+            margin-bottom: 30px;
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .module-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #10b981;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .module-number {
+            background: #10b981;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 16px;
+        }
+
+        .topics {
+            list-style: none;
+            padding-left: 50px;
+        }
+
+        .topics li {
+            padding: 8px 0;
+            position: relative;
+        }
+
+        .topics li:before {
+            content: "✓";
+            position: absolute;
+            left: -25px;
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e5e7eb;
+            text-align: center;
+            color: #6b7280;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🎓 BILLMON</div>
+            <h1>Python Full Stack Development</h1>
+            <p class="subtitle">Complete Web Development with Django & Modern Frameworks</p>
+        </div>
+
+        <div class="course-info">
+            <div class="info-grid">
+                <div class="info-item"><span class="info-label">Duration:</span><span class="info-value">5-6
+                        Months</span></div>
+                <div class="info-item"><span class="info-label">Level:</span><span class="info-value">Beginner to
+                        Advanced</span></div>
+                <div class="info-item"><span class="info-label">Mode:</span><span class="info-value">Online / Offline /
+                        Hybrid</span></div>
+                <div class="info-item"><span class="info-label">Certificate:</span><span class="info-value">Yes</span>
+                </div>
+            </div>
+        </div>
+
+        <h2>📚 Course Overview</h2>
+        <p style="margin-bottom: 20px; color: #4b5563;">
+            Master Python Full Stack development with Django and modern frameworks. Learn to build scalable web
+            applications,
+            RESTful APIs, and integrate with frontend technologies. Perfect for aspiring full-stack developers.
+        </p>
+
+        <h2>📖 Detailed Syllabus</h2>
+
+        <div class="module">
+            <div class="module-title"><span class="module-number">1</span>Python Fundamentals</div>
+            <ul class="topics">
+                <li>Python Basics & Syntax</li>
+                <li>Data Types, Variables & Operators</li>
+                <li>Control Flow & Loops</li>
+                <li>Functions & Lambda Expressions</li>
+                <li>Object-Oriented Programming</li>
+                <li>File Handling & Exception Handling</li>
+            </ul>
+        </div>
+
+        <div class="module">
+            <div class="module-title"><span class="module-number">2</span>Django Framework</div>
+            <ul class="topics">
+                <li>Django Setup & Project Structure</li>
+                <li>Models, Views & Templates (MVT)</li>
+                <li>URL Routing & Forms</li>
+                <li>Django ORM & Database Queries</li>
+                <li>User Authentication & Authorization</li>
+                <li>Admin Panel Customization</li>
+            </ul>
+        </div>
+
+        <div class="module">
+            <div class="module-title"><span class="module-number">3</span>Flask & REST APIs</div>
+            <ul class="topics">
+                <li>Flask Framework Basics</li>
+                <li>RESTful API Design Principles</li>
+                <li>Flask-RESTful Extension</li>
+                <li>API Authentication (JWT)</li>
+                <li>Request Validation & Error Handling</li>
+                <li>API Documentation with Swagger</li>
+            </ul>
+        </div>
+
+        <div class="module">
+            <div class="module-title"><span class="module-number">4</span>PostgreSQL Database</div>
+            <ul class="topics">
+                <li>PostgreSQL Installation & Setup</li>
+                <li>SQL Fundamentals & CRUD Operations</li>
+                <li>Advanced Queries & Joins</li>
+                <li>Database Design & Normalization</li>
+                <li>Indexing & Performance Optimization</li>
+                <li>Database Migrations</li>
+            </ul>
+        </div>
+
+        <div class="module">
+            <div class="module-title"><span class="module-number">5</span>Frontend Integration (React/Vue.js)</div>
+            <ul class="topics">
+                <li>Frontend Framework Basics</li>
+                <li>Component-Based Architecture</li>
+                <li>State Management</li>
+                <li>API Integration with Backend</li>
+                <li>Routing & Navigation</li>
+                <li>Form Handling & Validation</li>
+            </ul>
+        </div>
+
+        <div class="module">
+            <div class="module-title"><span class="module-number">6</span>Deployment & DevOps</div>
+            <ul class="topics">
+                <li>Git Version Control</li>
+                <li>Virtual Environments & Dependencies</li>
+                <li>Docker Containerization</li>
+                <li>AWS/Heroku Deployment</li>
+                <li>CI/CD Pipelines</li>
+                <li>Monitoring & Logging</li>
+            </ul>
+        </div>
+
+        <h2>🎯 Learning Outcomes</h2>
+        <ul class="topics" style="padding-left: 25px; margin-bottom: 30px;">
+            <li>Build full-stack web applications with Python</li>
+            <li>Create robust backends with Django and Flask</li>
+            <li>Design and implement RESTful APIs</li>
+            <li>Work with PostgreSQL databases</li>
+            <li>Integrate frontend frameworks</li>
+            <li>Deploy applications to cloud platforms</li>
+        </ul>
+
+        <h2>💼 Career Opportunities</h2>
+        <ul class="topics" style="padding-left: 25px;">
+            <li>Python Full-Stack Developer</li>
+            <li>Django Developer</li>
+            <li>Backend Python Developer</li>
+            <li>API Developer</li>
+            <li>Web Application Developer</li>
+        </ul>
+
+        <div class="footer">
+            <p><strong>BILLMON - Excellence in IT Education</strong></p>
+            <p>For more information, visit www.billmon.com or contact us at info@billmon.com</p>
+        </div>
+    </div>
+</body>
+
+</html>
